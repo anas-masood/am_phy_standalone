@@ -25,3 +25,5 @@
 | ctrl+w            |                  | Similarity view  | Add comment (similarity view selection)
 | ctrl+alt+w        |                  | Both views       | Add comment (all selected clusters)
 | alt+o             | StickyOrder      | Cluster view     | Toggle sticky ordering (on: sort by order; off: reset to id)
+| :col name ...     | HideColumns      | Both views       | Hide or show the named columns (snippet, no key)
+| :colall           |                  |                  | Show all columns (snippet, no key)

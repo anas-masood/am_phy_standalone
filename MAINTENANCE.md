@@ -92,6 +92,10 @@ Then set `~/.phy/phy_config.py` as in `README.md`.
 
 Newest first. One line per change: date, what, why.
 
+- 2026-12-07: new plugin HideColumns: hide and show columns of the cluster and similarity views while phy runs
+  (menu button of the view > Columns; snippets `:col <names>`, `:colall`), where MEAColumns only removes them at the
+  start. One CSS rule per hidden column, so nothing runs per selection, merge or split: no measurable cost on a set
+  of 97 M spikes.
 - 2026-11-03: gollischlab remote removed; plugins maintained here only (to avoid two copies).
 - 2026-11-03: plugins installed with phy (`phy.am_plugins.PLUGINS_DIR`); README section.
 - 2026-11-03: Anas's plugin edits (AssignQuality, EventMarker, MEAColumns, WriteComments, shortcuts) and new plugins
