@@ -26,6 +26,10 @@ still be pulled from the colleague's fork (below).
   can go in `phy/am_plugins/__helpers__/` or a file named `__something.py`, but anything else ending in `.py` is
   imported as a plugin.
 - `phy/am_plugins/shortcuts.md`: the keyboard shortcuts of the plugins. Update it with every new shortcut.
+- `phy/am_match/`: the engine of the plugin ConcatenateDays (scores, depth shift, caches, the `reference` command).
+  The plugin file holds the views, the keys and what is saved; the user guide is
+  `phy/am_plugins/ConcatenateDays.md`. The tests are scripts: `python phy/am_match/tests/test_rounds.py` prints one
+  `PASS` line per test.
 - `plugins/`: upstream phy's example plugins. Not used; do not confuse with `phy/am_plugins/`.
 
 ## This computer
@@ -92,6 +96,13 @@ Then set `~/.phy/phy_config.py` as in `README.md`.
 
 Newest first. One line per change: date, what, why.
 
+- 2026-12-11: new plugin ConcatenateDays with its engine `phy/am_match/`: while one concat set is curated, it shows
+  for every cluster the best candidates of a set of the same shank curated before (white trace, CandidateView,
+  CandidateListView), and the two are linked by hand (`b`). Links and match comments follow the curated set through
+  its merges and splits; linked units are blue in both sets. It only informs: clusters and labels are never changed.
+  Without `concat_match/reference.json` in the data folder phy runs as without the plugin (measured 2026-12-07 on a
+  set of 97 M spikes with the raw data). The cost with the plugin on, on a full set, is not measured for this version.
+  Guide: `phy/am_plugins/ConcatenateDays.md`.
 - 2026-12-07: new plugin HideColumns: hide and show columns of the cluster and similarity views while phy runs
   (menu button of the view > Columns; snippets `:col <names>`, `:colall`), where MEAColumns only removes them at the
   start. One CSS rule per hidden column, so nothing runs per selection, merge or split: no measurable cost on a set

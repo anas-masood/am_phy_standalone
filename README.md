@@ -28,10 +28,18 @@ c = get_config()
 c.Plugins.dirs = [PLUGINS_DIR]
 c.TemplateGUI.plugins = ['MEAColumns', 'AssignQuality', 'EventMarker', 'JumpInTrace', 'MarkChannel', 'Recluster',
                          'ReorderColumns', 'SelectionOptions', 'SplitShortISI', 'WriteComments', 'TraceMarkChannel',
-                         'StickyOrder', 'WaveformThr', 'CoincidentSpikes', 'MarkDirty']
+                         'StickyOrder', 'WaveformThr', 'CoincidentSpikes', 'MarkDirty', 'HideColumns',
+                         'ConcatenateDays']
 ```
 
 Shortcuts are listed in `phy/am_plugins/shortcuts.md`.
+
+### Match units between two concat sets
+
+`ConcatenateDays` shows, while you curate one concat set, the best candidates of a set of the same shank that you
+curated before, and links them with one key. It only informs: it never changes clusters or labels, and without its
+pointer file in the data folder phy runs as if the plugin was not there. Setup, workflow and shortcuts:
+[`phy/am_plugins/ConcatenateDays.md`](phy/am_plugins/ConcatenateDays.md).
 
 ### Pull phy fixes from the colleague's fork
 

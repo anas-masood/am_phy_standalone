@@ -27,3 +27,18 @@
 | alt+o             | StickyOrder      | Cluster view     | Toggle sticky ordering (on: sort by order; off: reset to id)
 | :col name ...     | HideColumns      | Both views       | Hide or show the named columns (snippet, no key)
 | :colall           |                  |                  | Show all columns (snippet, no key)
+| b                 | ConcatenateDays  | Concat menu      | Confirm link: the selected cluster is the candidate shown in white
+| shift+b           |                  |                  | Remove the link of the selected cluster
+| ctrl+shift+down   |                  |                  | Next candidate of the selected cluster
+| ctrl+shift+up     |                  |                  | Previous candidate
+| ctrl+alt+shift+f  |                  |                  | Next fixed candidate of the list (selects its match)
+| ctrl+alt+shift+d  |                  |                  | Previous fixed candidate
+| ctrl+alt+shift+c  |                  |                  | Next of the 5 best matches of that fixed candidate
+| ctrl+alt+shift+x  |                  |                  | That fixed candidate has no match in this set
+| ctrl+alt+shift+w  |                  |                  | Write a match comment on the candidate shown in white
+| ctrl+alt+shift+i  |                  |                  | Match info line on every selection, on / off
+| :cdw              |                  |                  | White trace in the waveform view, on / off (snippet, no key)
+| :cda              |                  |                  | Link any candidate, also one that is not good in set 1 (snippet, no key)
+| :cfg :cf5 :cfn    |                  |                  | Filter the clusters by their candidates (snippets, no key)
+
+ConcatenateDays: setup, workflow and the snippet of every key are in `ConcatenateDays.md`.
